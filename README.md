@@ -4,6 +4,9 @@ An interactive, one-page PDF with **Government**, **Governor**, **State Senate**
 **State House**, and **U.S. Senate** tabs. Select any state to open its card and
 keep that state selected while switching views.
 
+The interactive PDF is **4.43 MB**, reduced from 23.72 MB by removing duplicate
+embedded fonts and PDF objects. Vector artwork and native controls are preserved.
+
 **[Download the interactive PDF](election-atlas.pdf?raw=1)** ·
 **[Download the Overleaf source ZIP](election-atlas-source.zip?raw=1)** ·
 [Overleaf project](https://www.overleaf.com/project/6b09ea329a7b04b9ca7be109)
@@ -21,7 +24,8 @@ trigger these PDF controls in Chrome.
 The LaTeX entry point is [`senate-map-latex.tex`](senate-map-latex.tex). Its name
 comes from the original Senate figure; it now builds all five views on one page.
 All required code, data, and vector artwork are included. Python and a network
-connection are not needed to compile the supplied source.
+connection are not needed to compile the supplied LaTeX source. The optional
+compression step below uses Python and pypdf.
 
 For Overleaf, import `election-atlas-source.zip`, select `senate-map-latex.tex`
 as the main document, and use **pdfLaTeX**. The ZIP is the exact source package
@@ -35,9 +39,19 @@ mkdir -p build
 pdflatex -interaction=nonstopmode -halt-on-error -output-directory=build -jobname=election-atlas senate-map-latex.tex
 ```
 
-The new PDF is `build/election-atlas.pdf`. The checked-in `election-atlas.pdf`
-is the verified Overleaf download. Build metadata and compression may differ
-between TeX engines without changing the figure or its controls.
+The new PDF is `build/election-atlas.pdf`. To reproduce the smaller download,
+run the lossless deduplication step after compiling:
+
+```sh
+python -m pip install -r requirements-compression.txt
+python compress_pdf.py build/election-atlas.pdf election-atlas.pdf
+```
+
+The checked-in `election-atlas.pdf` is the optimized copy of the verified Overleaf
+download. Overleaf's direct PDF download may be larger; the source ZIP remains
+the original LaTeX package. Compression removes repeated font and resource
+objects without rasterizing, flattening, or changing the artwork. Build metadata
+and compression may differ between TeX engines.
 
 | File | Purpose |
 | --- | --- |
@@ -48,15 +62,18 @@ between TeX engines without changing the figure or its controls.
 | `atlas-data.json` | Display data and underlying election records |
 | `research-government.json`, `research-override-rules.json` | Sourced government-control and override-rule research |
 | `election-atlas.pdf` | Finished one-page interactive document |
+| `compress_pdf.py`, `requirements-compression.txt` | Reproducible lossless PDF compression |
 | `validation-summary.json`, `SHA256SUMS` | Verification summary and published artifact checksums |
 
 ## Verification
 
-The downloaded Overleaf PDF was checked for one page, all 250 state/view
+The optimized PDF was checked for one page, all 250 state/view
 combinations, all 25 ordered tab transitions, all 50 state and abbreviation
 selections, eight Northeast callouts, source links, and Clear/Close controls.
 The native PDFium checks exercised 599 event sequences and compared all 255
 embedded artwork appearances with the source assets. All 240,928 checks passed.
+All 42 captured desktop and narrow-width images are pixel-identical to the
+original Overleaf download.
 Desktop and narrow-width renders were inspected. PDF pages have a fixed layout;
 small screens require zooming and mobile form support varies.
 

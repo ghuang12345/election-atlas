@@ -1,6 +1,6 @@
 {
   "as_of": "2026-11-27",
-  "pdf_sha256": "d8ed179c7ea1263ee5042a8f48955074830cce8037410f637d70759046e8d165",
+  "pdf_sha256": "beb60c9a72b4e938f5925303579d6e99d010e1c116c1cac6ac0e2b32a7a0b50c",
   "source_zip_sha256": "fb2d42e9267dad548e369c9c6240ba9b4ce668254420e17ab8eca19876268241",
   "pages": 1,
   "views": [
@@ -20,5 +20,18 @@
   "native_event_sequences": 599,
   "embedded_artwork_pages_verified": 255,
   "interaction_engine": "PDFium",
-  "result": "passed"
+  "result": "passed",
+  "pdf_bytes": 4434088,
+  "compression": {
+    "method": "Repeated exact-object deduplication and compact object numbering",
+    "library": "pypdf 6.21.4",
+    "original_bytes": 23723440,
+    "optimized_bytes": 4434088,
+    "reduction_percent": 81.31,
+    "lossless": true,
+    "captured_renders_compared": 42,
+    "captured_renders_pixel_identical": 42,
+    "page_content_and_font_resources_unchanged": true,
+    "annotation_actions_unchanged": 9640
+  }
 }
