@@ -1,0 +1,36 @@
+% Native PDF AcroForm controls; no JavaScript or optional-content layers.
+% Compatible with pdfLaTeX and XeLaTeX/Tectonic.
+\newsavebox\appearancebox
+\def\PDFFields{}
+% #1 id, #2 width bp, #3 height bp, #4 TeX appearance
+\newcommand\MakeAppearance[4]{%
+  \sbox\appearancebox{\raisebox{0pt}[#3bp][0pt]{#4}}%
+  \ifdefined\XeTeXversion
+    \special{pdf:bxobj @ap#1 width #2bp height #3bp depth 0bp}%
+    \usebox\appearancebox
+    \special{pdf:exobj}%
+    \expandafter\xdef\csname ap#1\endcsname{@ap#1}%
+  \else
+    \immediate\pdfxform\appearancebox
+    \expandafter\xdef\csname ap#1\endcsname{\the\pdflastxform\space 0 R}%
+  \fi
+}
+% Optional border width, then field id, width bp, height bp, and dictionary.
+% Empty-appearance controls use width 1000: PDFium discards their focus box
+% because it extends beyond the page. The existing empty AP remains invisible.
+\newcommand\PDFWidget[5][0]{%
+  \ifdefined\XeTeXversion
+    \special{pdf:ann @#2 width #3bp height #4bp depth 0bp << /Type /Annot /Subtype /Widget /T (#2) /FT /Btn /Border [0 0 #1] /BS << /W #1 /S /S >> #5 >>}%
+    \xdef\PDFFields{\PDFFields\space @#2}%
+  \else
+    \pdfannot width #3bp height #4bp depth 0bp { /Subtype /Widget /T (#2) /FT /Btn /Border [0 0 #1] /BS << /W #1 /S /S >> #5 }%
+    \xdef\PDFFields{\PDFFields\space \the\pdflastannot\space 0 R}%
+  \fi
+}
+\newcommand\FinishFields{%
+  \ifdefined\XeTeXversion
+    \special{pdf:put @catalog << /AcroForm << /Fields [\PDFFields] /NeedAppearances false >> >>}%
+  \else
+    \pdfcatalog{/AcroForm << /Fields [\PDFFields] /NeedAppearances false >>}%
+  \fi
+}

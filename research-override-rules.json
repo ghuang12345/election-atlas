@@ -1,0 +1,2177 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-11-27",
+  "purpose": "Ordinary-bill veto-override thresholds for the 2027 state-government map",
+  "scope": "50 states; current constitutional ordinary full-bill veto override rules. Revenue, appropriation, emergency, amendatory/reduction veto, and specialized original-passage rules are excluded from the ordinary threshold but material exceptions are noted.",
+  "methodology": "Legal fraction and vote denominator were checked against NCSL and state constitutional text, legislative guides/rules, or judicial interpretation. Integer thresholds are derived from the verified legal rule and NCSL's authorized chamber sizes, assuming no vacancies, full attendance and every member voting. Strict majorities use floor(n/2)+1; fractional thresholds use ceiling. These numbers indicate sufficient aligned seats under these assumptions, not a prediction that any coalition will vote together.",
+  "display_guidance": "Hatching based on these numbers should be described as meeting the ordinary-bill veto-override threshold at full attendance. A Senate alone cannot override a veto in a bicameral state. Alaska must use the combined 40-of-60 joint rule and must not be treated as independent 14-of-20 and 27-of-40 chamber thresholds. Nebraska is unicameral.",
+  "global_sources": [
+    {
+      "title": "NCSL: Veto Overrides and Supermajorities",
+      "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+      "updated": "2025-01-07",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "title": "NCSL: 2026 Legislative Races by State and Chamber",
+      "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+      "updated": "2026-06-25",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "states": [
+    {
+      "state": "AL",
+      "name": "Alabama",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article V, §125",
+      "rule_text": "More than one-half of members elected to each chamber must vote to override.",
+      "numerator": 1,
+      "denominator": 2,
+      "comparison": "strictly_greater_than",
+      "basis": "elected_members",
+      "senate_members": 35,
+      "house_members": 105,
+      "senate_threshold": 18,
+      "house_threshold": 53,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "floor(membership/2)+1",
+      "attendance_sensitive": false,
+      "notes": "Strict majority, not exactly one-half. Full-seat thresholds: 18 Senate and 53 House.",
+      "rule_sources": [
+        {
+          "title": "Alabama: official constitutional text or legislative explanation (Article V, §125)",
+          "url": "https://alison.legislature.state.al.us/legislative-process",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "AK",
+      "name": "Alaska",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article II, §16",
+      "rule_text": "Two-thirds of the combined legislature voting in joint session must approve an ordinary bill override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "joint_membership",
+      "senate_members": 20,
+      "house_members": 40,
+      "senate_threshold": null,
+      "house_threshold": null,
+      "joint_members": 60,
+      "joint_threshold": 40,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": false,
+      "notes": "Ordinary bills require one joint vote: 40 of the combined 60 legislators. There is no separate Senate or House override threshold. Revenue and appropriation bills/items have a separate rule and are outside this dataset's ordinary-bill classification.",
+      "rule_sources": [
+        {
+          "title": "Alaska: official constitutional text or legislative explanation (Article II, §16)",
+          "url": "https://ltgov.alaska.gov/information/alaskas-constitution/",
+          "retrieved": "2026-11-27"
+        },
+        {
+          "title": "Alaska: supplementary official explanation (Article II, §16)",
+          "url": "https://akleg.gov/docs/pdf/Alaska_Constitution.pdf",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "AZ",
+      "name": "Arizona",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article V, §7",
+      "rule_text": "2/3 of members elected to each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "elected_members",
+      "senate_members": 30,
+      "house_members": 60,
+      "senate_threshold": 20,
+      "house_threshold": 40,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": false,
+      "notes": "Emergency measures are excluded from Article V §7's ordinary-bill rule and are outside this dataset's scope.",
+      "rule_sources": [
+        {
+          "title": "Arizona: official constitutional text or legislative explanation (Article V, §7)",
+          "url": "https://www.azleg.gov/const/5/7.htm",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "AR",
+      "name": "Arkansas",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article VI, §15",
+      "rule_text": "More than one-half of members elected to each chamber must vote to override.",
+      "numerator": 1,
+      "denominator": 2,
+      "comparison": "strictly_greater_than",
+      "basis": "elected_members",
+      "senate_members": 35,
+      "house_members": 100,
+      "senate_threshold": 18,
+      "house_threshold": 51,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "floor(membership/2)+1",
+      "attendance_sensitive": false,
+      "notes": "Strict majority, not exactly one-half. Special original-passage requirements for taxes, spending, or measures enacted by voters are outside this ordinary-bill classification.",
+      "rule_sources": [
+        {
+          "title": "Arkansas: official constitutional text or legislative explanation (Article VI, §15)",
+          "url": "https://www.sos.arkansas.gov/uploads/elections/Arkansas_Election_Laws_and_Constitution_2025_Edition.pdf",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "CA",
+      "name": "California",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article IV, §10(a)",
+      "rule_text": "2/3 of the membership of each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "total_membership",
+      "senate_members": 40,
+      "house_members": 80,
+      "senate_threshold": 27,
+      "house_threshold": 54,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": false,
+      "notes": "Counts apply to a fully occupied legislature and ordinary bills; specialized bill categories and procedural rules are outside this calculation.",
+      "rule_sources": [
+        {
+          "title": "California: official constitutional text or legislative explanation (Article IV, §10(a))",
+          "url": "https://www.senate.ca.gov/sites/senate.ca.gov/files/2021-22_constitution_ada.pdf",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "CO",
+      "name": "Colorado",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article IV, §11",
+      "rule_text": "2/3 of members elected to each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "elected_members",
+      "senate_members": 35,
+      "house_members": 65,
+      "senate_threshold": 24,
+      "house_threshold": 44,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": false,
+      "notes": "Counts apply to a fully occupied legislature and ordinary bills; specialized bill categories and procedural rules are outside this calculation.",
+      "rule_sources": [
+        {
+          "title": "Colorado: official constitutional text or legislative explanation (Article IV, §11)",
+          "url": "https://content.leg.colorado.gov/sites/default/files/colorado-legislative-rules-2025-accessible.pdf",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "CT",
+      "name": "Connecticut",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article IV, §15",
+      "rule_text": "2/3 of the membership of each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "total_membership",
+      "senate_members": 36,
+      "house_members": 151,
+      "senate_threshold": 24,
+      "house_threshold": 101,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": false,
+      "notes": "The constitution's reference to two-thirds of each house is explained by the General Assembly as two-thirds of the membership.",
+      "rule_sources": [
+        {
+          "title": "Connecticut: official constitutional text or legislative explanation (Article IV, §15)",
+          "url": "https://portal.ct.gov/sots/register-manual/section-i/constitution-of-the-state-of-connecticut",
+          "retrieved": "2026-11-27"
+        },
+        {
+          "title": "Connecticut: supplementary official explanation (Article IV, §15)",
+          "url": "https://www.cga.ct.gov/asp/content/terms.asp",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "DE",
+      "name": "Delaware",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article III, §18",
+      "rule_text": "3/5 of members elected to each chamber must vote to override.",
+      "numerator": 3,
+      "denominator": 5,
+      "comparison": "at_least",
+      "basis": "elected_members",
+      "senate_members": 21,
+      "house_members": 41,
+      "senate_threshold": 13,
+      "house_threshold": 25,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": false,
+      "notes": "Counts apply to a fully occupied legislature and ordinary bills; specialized bill categories and procedural rules are outside this calculation.",
+      "rule_sources": [
+        {
+          "title": "Delaware: official constitutional text or legislative explanation (Article III, §18)",
+          "url": "https://www.delcode.delaware.gov/constitution/constitution.html",
+          "retrieved": "2026-11-27"
+        },
+        {
+          "title": "Delaware: supplementary official explanation (Article III, §18)",
+          "url": "https://www.legis.delaware.gov/Resources/GlossaryOfTerms",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "FL",
+      "name": "Florida",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article III, §8(c)",
+      "rule_text": "2/3 of members present and voting in each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "present_and_voting",
+      "senate_members": 40,
+      "house_members": 120,
+      "senate_threshold": 27,
+      "house_threshold": 80,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": true,
+      "notes": "The official Senate glossary interprets the two-thirds override requirement as two-thirds of members voting, with the chamber's normal quorum requirement.",
+      "rule_sources": [
+        {
+          "title": "Florida: official constitutional text or legislative explanation (Article III, §8(c))",
+          "url": "https://www.flsenate.gov/Reference/Glossary/",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "GA",
+      "name": "Georgia",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article III, §V, paragraph XIII",
+      "rule_text": "2/3 of the full membership to which each chamber is entitled must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "entitled_membership",
+      "senate_members": 56,
+      "house_members": 180,
+      "senate_threshold": 38,
+      "house_threshold": 120,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": false,
+      "notes": "Counts apply to a fully occupied legislature and ordinary bills; specialized bill categories and procedural rules are outside this calculation.",
+      "rule_sources": [
+        {
+          "title": "Georgia: official constitutional text or legislative explanation (Article III, §V, paragraph XIII)",
+          "url": "https://sos.ga.gov/sites/default/files/2023-08/Georgia%20Constitution%20-%20Electronic%20Version%20-%20January%2C%202023.pdf",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "HI",
+      "name": "Hawaii",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article III, §17",
+      "rule_text": "2/3 of the full membership to which each chamber is entitled must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "entitled_membership",
+      "senate_members": 25,
+      "house_members": 51,
+      "senate_threshold": 17,
+      "house_threshold": 34,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": false,
+      "notes": "Counts apply to a fully occupied legislature and ordinary bills; specialized bill categories and procedural rules are outside this calculation.",
+      "rule_sources": [
+        {
+          "title": "Hawaii: official constitutional text or legislative explanation (Article III, §17)",
+          "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol01_Ch0001-0042F/05-CONST/CONST_0003-0017.htm",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "ID",
+      "name": "Idaho",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article IV, §10",
+      "rule_text": "2/3 of members present in each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "present_members",
+      "senate_members": 35,
+      "house_members": 70,
+      "senate_threshold": 24,
+      "house_threshold": 47,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": true,
+      "notes": "Counts apply to a fully occupied legislature and ordinary bills; specialized bill categories and procedural rules are outside this calculation.",
+      "rule_sources": [
+        {
+          "title": "Idaho: official constitutional text or legislative explanation (Article IV, §10)",
+          "url": "https://archive.sos.idaho.gov/downloads/Idaho_Constitution.pdf",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "IL",
+      "name": "Illinois",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article IV, §9(c)",
+      "rule_text": "3/5 of members elected to each chamber must vote to override.",
+      "numerator": 3,
+      "denominator": 5,
+      "comparison": "at_least",
+      "basis": "elected_members",
+      "senate_members": 59,
+      "house_members": 118,
+      "senate_threshold": 36,
+      "house_threshold": 71,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": false,
+      "notes": "This is the override of a full bill veto. Appropriation reductions and acceptance of amendatory veto recommendations have different rules and are excluded.",
+      "rule_sources": [
+        {
+          "title": "Illinois: official constitutional text or legislative explanation (Article IV, §9(c))",
+          "url": "https://lrb.ilga.gov/Commission/lrb/conent.htm",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "IN",
+      "name": "Indiana",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article V, §14",
+      "rule_text": "More than one-half of members elected to each chamber must vote to override.",
+      "numerator": 1,
+      "denominator": 2,
+      "comparison": "strictly_greater_than",
+      "basis": "elected_members",
+      "senate_members": 50,
+      "house_members": 100,
+      "senate_threshold": 26,
+      "house_threshold": 51,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "floor(membership/2)+1",
+      "attendance_sensitive": false,
+      "notes": "Strict majority, not exactly one-half. Current NCSL classification corroborates the official state guide's full-membership rule.",
+      "rule_sources": [
+        {
+          "title": "Indiana: official constitutional text or legislative explanation (Article V, §14)",
+          "url": "https://www.in.gov/portal/files/WebPageFactsBooklet.pdf",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "IA",
+      "name": "Iowa",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article III, §16",
+      "rule_text": "2/3 of the membership of each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "total_membership",
+      "senate_members": 50,
+      "house_members": 100,
+      "senate_threshold": 34,
+      "house_threshold": 67,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": false,
+      "notes": "Counts apply to a fully occupied legislature and ordinary bills; specialized bill categories and procedural rules are outside this calculation.",
+      "rule_sources": [
+        {
+          "title": "Iowa: official constitutional text or legislative explanation (Article III, §16)",
+          "url": "https://www.legis.iowa.gov/docs/shelves/code/ocr/2026%20Iowa%20Code.pdf",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "KS",
+      "name": "Kansas",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article II, §14(a)",
+      "rule_text": "2/3 of members then elected or appointed and qualified in each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "elected_or_appointed_and_qualified",
+      "senate_members": 40,
+      "house_members": 125,
+      "senate_threshold": 27,
+      "house_threshold": 84,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": false,
+      "notes": "The denominator is members then elected or appointed and qualified. The displayed counts assume every authorized seat is occupied and qualified.",
+      "rule_sources": [
+        {
+          "title": "Kansas: official constitutional text or legislative explanation (Article II, §14(a))",
+          "url": "https://www.sos.ks.gov/publications/kansas-constitution/kansas-constitution-article-2.html",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "KY",
+      "name": "Kentucky",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "§88",
+      "rule_text": "More than one-half of members elected to each chamber must vote to override.",
+      "numerator": 1,
+      "denominator": 2,
+      "comparison": "strictly_greater_than",
+      "basis": "elected_members",
+      "senate_members": 38,
+      "house_members": 100,
+      "senate_threshold": 20,
+      "house_threshold": 51,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "floor(membership/2)+1",
+      "attendance_sensitive": false,
+      "notes": "Strict majority, not exactly one-half.",
+      "rule_sources": [
+        {
+          "title": "Kentucky: official constitutional text or legislative explanation (§88)",
+          "url": "https://legislature.ky.gov/LRC/Publications/Informational%20Bulletins/ib177.pdf",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "LA",
+      "name": "Louisiana",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article III, §18(C)(1)",
+      "rule_text": "2/3 of members elected to each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "elected_members",
+      "senate_members": 39,
+      "house_members": 105,
+      "senate_threshold": 26,
+      "house_threshold": 70,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": false,
+      "notes": "Counts apply to a fully occupied legislature and ordinary bills; specialized bill categories and procedural rules are outside this calculation.",
+      "rule_sources": [
+        {
+          "title": "Louisiana: official constitutional text or legislative explanation (Article III, §18(C)(1))",
+          "url": "https://www.legis.la.gov/LEGIS/Law.aspx?d=206414",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "ME",
+      "name": "Maine",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article IV, Part Third, §2",
+      "rule_text": "2/3 of members present and voting in each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "present_and_voting",
+      "senate_members": 35,
+      "house_members": 151,
+      "senate_threshold": 24,
+      "house_threshold": 101,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": true,
+      "notes": "Use present and voting for an ordinary full bill veto. Reduction vetoes of dollar amounts have a separate elected-majority rule and are excluded.",
+      "rule_sources": [
+        {
+          "title": "Maine: official constitutional text or legislative explanation (Article IV, Part Third, §2)",
+          "url": "https://legislature.maine.gov/ros/LawsOfMaine/App/views/constitution.html",
+          "retrieved": "2026-11-27"
+        },
+        {
+          "title": "Maine: supplementary official explanation (Article IV, Part Third, §2)",
+          "url": "https://www.maine.gov/legis/path/path.htm",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "MD",
+      "name": "Maryland",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article II, §17(a)",
+      "rule_text": "3/5 of members elected to each chamber must vote to override.",
+      "numerator": 3,
+      "denominator": 5,
+      "comparison": "at_least",
+      "basis": "elected_members",
+      "senate_members": 47,
+      "house_members": 141,
+      "senate_threshold": 29,
+      "house_threshold": 85,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": false,
+      "notes": "Counts apply to a fully occupied legislature and ordinary bills; specialized bill categories and procedural rules are outside this calculation.",
+      "rule_sources": [
+        {
+          "title": "Maryland: official constitutional text or legislative explanation (Article II, §17(a))",
+          "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=c2&enactments=false&section=17",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "MA",
+      "name": "Massachusetts",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Part II, Chapter I, §I, Article II",
+      "rule_text": "2/3 of members present in each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "present_members",
+      "senate_members": 40,
+      "house_members": 160,
+      "senate_threshold": 27,
+      "house_threshold": 107,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": true,
+      "notes": "Constitutional text refers to members present; the full-attendance threshold is 27 Senate and 107 House.",
+      "rule_sources": [
+        {
+          "title": "Massachusetts: official constitutional text or legislative explanation (Part II, Chapter I, §I, Article II)",
+          "url": "https://malegislature.gov/Laws/Constitution?os=app",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "MI",
+      "name": "Michigan",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article IV, §33",
+      "rule_text": "2/3 of members elected to and serving in each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "elected_and_serving",
+      "senate_members": 38,
+      "house_members": 110,
+      "senate_threshold": 26,
+      "house_threshold": 74,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": false,
+      "notes": "Vacancies can reduce the elected-and-serving denominator. Displayed thresholds assume all 38 Senate and 110 House seats are filled.",
+      "rule_sources": [
+        {
+          "title": "Michigan: official constitutional text or legislative explanation (Article IV, §33)",
+          "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Article-IV-33",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "MN",
+      "name": "Minnesota",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article IV, §23",
+      "rule_text": "2/3 of members elected to each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "elected_members",
+      "senate_members": 67,
+      "house_members": 134,
+      "senate_threshold": 45,
+      "house_threshold": 90,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": false,
+      "notes": "Official House Research explicitly says all elected members, rather than only those present and voting; it confirms 45 Senate and 90 House votes.",
+      "rule_sources": [
+        {
+          "title": "Minnesota: official constitutional text or legislative explanation (Article IV, §23)",
+          "url": "https://www.revisor.mn.gov/constitution/",
+          "retrieved": "2026-11-27"
+        },
+        {
+          "title": "Minnesota: supplementary official explanation (Article IV, §23)",
+          "url": "https://www.house.mn.gov/hrd/pubs/ML5_GovReview.pdf",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "MS",
+      "name": "Mississippi",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article IV, §72; House Rule 103(3)",
+      "rule_text": "2/3 of members present and voting in each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "present_and_voting",
+      "senate_members": 52,
+      "house_members": 122,
+      "senate_threshold": 35,
+      "house_threshold": 82,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": true,
+      "notes": "Present-and-voting basis is stated in House Rule 103(3), with a quorum required, and the Secretary of State's legislative guide. Do not confuse this with constitutional-amendment voting rules.",
+      "rule_sources": [
+        {
+          "title": "Mississippi: official constitutional text or legislative explanation (Article IV, §72; House Rule 103(3))",
+          "url": "https://billstatus.ls.state.ms.us/documents/2024/html/HR/HR0067PS.htm",
+          "retrieved": "2026-11-27"
+        },
+        {
+          "title": "Mississippi: supplementary official explanation (Article IV, §72; House Rule 103(3))",
+          "url": "https://www.sos.ms.gov/content/documents/ed_pubs/pubs/BlueBook16-20/16%20Legislative%20Section%20095-162.pdf",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "MO",
+      "name": "Missouri",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article III, §32",
+      "rule_text": "2/3 of members elected to each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "elected_members",
+      "senate_members": 34,
+      "house_members": 163,
+      "senate_threshold": 23,
+      "house_threshold": 109,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": false,
+      "notes": "Counts apply to a fully occupied legislature and ordinary bills; specialized bill categories and procedural rules are outside this calculation.",
+      "rule_sources": [
+        {
+          "title": "Missouri: official constitutional text or legislative explanation (Article III, §32)",
+          "url": "https://revisor.mo.gov/main/OneSection.aspx?constit=y&section=III+++32",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "MT",
+      "name": "Montana",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article VI, §10(3)-(4)",
+      "rule_text": "2/3 of members present in each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "present_members",
+      "senate_members": 50,
+      "house_members": 100,
+      "senate_threshold": 34,
+      "house_threshold": 67,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": true,
+      "notes": "In-session override: two-thirds present in each house. After adjournment, Article VI §10(4)(a) provides a mail poll for a bill originally approved by two-thirds present; that poll needs two-thirds of the members of each house. Section 10(4)(b) separately permits reconvening under law.",
+      "rule_sources": [
+        {
+          "title": "Montana: official constitutional text or legislative explanation (Article VI, §10(3)-(4))",
+          "url": "https://mca.legmt.gov/bills/mca_2023/title_0000/article_0060/part_0010/section_0100/0000-0060-0010-0100.html",
+          "retrieved": "2026-11-27"
+        },
+        {
+          "title": "Montana: supplementary official explanation (Article VI, §10(3)-(4))",
+          "url": "https://archive.legmt.gov/content/Sessions/69th/2025-Rules-of-MT-Legislature.pdf",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "NE",
+      "name": "Nebraska",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article IV, §15",
+      "rule_text": "Three-fifths of elected members of the unicameral legislature must vote to override.",
+      "numerator": 3,
+      "denominator": 5,
+      "comparison": "at_least",
+      "basis": "elected_members",
+      "senate_members": 49,
+      "house_members": null,
+      "senate_threshold": 30,
+      "house_threshold": null,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": false,
+      "notes": "Unicameral legislature: 30 of 49 senators. House membership and threshold are not applicable. Cloture and emergency effective-date requirements are separate from the ordinary veto override.",
+      "rule_sources": [
+        {
+          "title": "Nebraska: official constitutional text or legislative explanation (Article IV, §15)",
+          "url": "https://nebraskalegislature.gov/laws/articles.php?article=IV-15",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "NV",
+      "name": "Nevada",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article IV, §35",
+      "rule_text": "2/3 of members elected to each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "elected_members",
+      "senate_members": 21,
+      "house_members": 42,
+      "senate_threshold": 14,
+      "house_threshold": 28,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": false,
+      "notes": "Counts apply to a fully occupied legislature and ordinary bills; specialized bill categories and procedural rules are outside this calculation.",
+      "rule_sources": [
+        {
+          "title": "Nevada: official constitutional text or legislative explanation (Article IV, §35)",
+          "url": "https://www.leg.state.nv.us/const/nvconst.html",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "NH",
+      "name": "New Hampshire",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Part II, Article 44",
+      "rule_text": "2/3 of members present and voting in each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "present_and_voting",
+      "senate_members": 24,
+      "house_members": 400,
+      "senate_threshold": 16,
+      "house_threshold": 267,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": true,
+      "notes": "The legislature's orientation manual and 2025 House calendar specify two-thirds present and voting.",
+      "rule_sources": [
+        {
+          "title": "New Hampshire: official constitutional text or legislative explanation (Part II, Article 44)",
+          "url": "https://gc.nh.gov/orientation/documents/handbooks/New%20Legislator%20Orientation%20Manual.pdf",
+          "retrieved": "2026-11-27"
+        },
+        {
+          "title": "New Hampshire: supplementary official explanation (Part II, Article 44)",
+          "url": "https://gc.nh.gov/house/calendars_journals/viewer.aspx?fileName=calendars%5C2025%5CNo49+December+05+2025.pdf",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "NJ",
+      "name": "New Jersey",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article V, §I, paragraph 14(a)",
+      "rule_text": "2/3 of the membership of each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "total_membership",
+      "senate_members": 40,
+      "house_members": 80,
+      "senate_threshold": 27,
+      "house_threshold": 54,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": false,
+      "notes": "Counts apply to a fully occupied legislature and ordinary bills; specialized bill categories and procedural rules are outside this calculation.",
+      "rule_sources": [
+        {
+          "title": "New Jersey: official constitutional text or legislative explanation (Article V, §I, paragraph 14(a))",
+          "url": "https://njleg.state.nj.us/constitution",
+          "retrieved": "2026-11-27"
+        },
+        {
+          "title": "New Jersey: supplementary official explanation (Article V, §I, paragraph 14(a))",
+          "url": "https://pub.njleg.state.nj.us/publications/Legislator_Handbook.pdf",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "NM",
+      "name": "New Mexico",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article IV, §22",
+      "rule_text": "2/3 of members present and voting in each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "present_and_voting",
+      "senate_members": 42,
+      "house_members": 70,
+      "senate_threshold": 28,
+      "house_threshold": 47,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": true,
+      "notes": "The ordinary override fraction and present-and-voting basis are given in Article IV §22. Veto timing and pocket-veto changes do not change the threshold calculated here.",
+      "rule_sources": [
+        {
+          "title": "New Mexico: official constitutional text or legislative explanation (Article IV, §22)",
+          "url": "https://www.sos.nm.gov/wp-content/uploads/2025/01/NM_Constitution_-2025-for-SOS.pdf",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "NY",
+      "name": "New York",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article IV, §7",
+      "rule_text": "2/3 of members elected to each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "elected_members",
+      "senate_members": 63,
+      "house_members": 150,
+      "senate_threshold": 42,
+      "house_threshold": 100,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": false,
+      "notes": "Counts apply to a fully occupied legislature and ordinary bills; specialized bill categories and procedural rules are outside this calculation.",
+      "rule_sources": [
+        {
+          "title": "New York: official constitutional text or legislative explanation (Article IV, §7)",
+          "url": "https://www.nysenate.gov/legislation/laws/CNS/A4S7",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "NC",
+      "name": "North Carolina",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article II, §22(1)",
+      "rule_text": "3/5 of members present and voting in each chamber must vote to override.",
+      "numerator": 3,
+      "denominator": 5,
+      "comparison": "at_least",
+      "basis": "present_and_voting",
+      "senate_members": 50,
+      "house_members": 120,
+      "senate_threshold": 30,
+      "house_threshold": 72,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": true,
+      "notes": "Counts apply to a fully occupied legislature and ordinary bills; specialized bill categories and procedural rules are outside this calculation.",
+      "rule_sources": [
+        {
+          "title": "North Carolina: official constitutional text or legislative explanation (Article II, §22(1))",
+          "url": "https://ncleg.gov/Laws/Constitution/Article2",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "ND",
+      "name": "North Dakota",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article V, §9",
+      "rule_text": "2/3 of members elected to each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "elected_members",
+      "senate_members": 47,
+      "house_members": 94,
+      "senate_threshold": 32,
+      "house_threshold": 63,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": false,
+      "notes": "Counts apply to a fully occupied legislature and ordinary bills; specialized bill categories and procedural rules are outside this calculation.",
+      "rule_sources": [
+        {
+          "title": "North Dakota: official constitutional text or legislative explanation (Article V, §9)",
+          "url": "https://www.ndcourts.gov/legal-resources/nd-constitution/article-v-executive-branch",
+          "retrieved": "2026-11-27"
+        },
+        {
+          "title": "North Dakota: supplementary official explanation (Article V, §9)",
+          "url": "https://ndlegis.gov/sites/default/files/resource/69-2025/legislative-rules/ssrules25b.pdf",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "OH",
+      "name": "Ohio",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article II, §16",
+      "rule_text": "3/5 of members elected to each chamber must vote to override.",
+      "numerator": 3,
+      "denominator": 5,
+      "comparison": "at_least",
+      "basis": "elected_members",
+      "senate_members": 33,
+      "house_members": 99,
+      "senate_threshold": 20,
+      "house_threshold": 60,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": false,
+      "notes": "Article II §16 also forbids repassage by fewer votes than the constitution requires for original passage. Thus a bill with a higher constitutional original-passage requirement needs that higher vote; the displayed 20/60 counts apply to ordinary bills.",
+      "rule_sources": [
+        {
+          "title": "Ohio: official constitutional text or legislative explanation (Article II, §16)",
+          "url": "https://codes.ohio.gov/ohio-constitution/section-2.16",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "OK",
+      "name": "Oklahoma",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article VI, §11",
+      "rule_text": "2/3 of members elected to each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "elected_members",
+      "senate_members": 48,
+      "house_members": 101,
+      "senate_threshold": 32,
+      "house_threshold": 68,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": false,
+      "notes": "Emergency measures have a separate constitutional rule and are excluded from this ordinary-bill classification.",
+      "rule_sources": [
+        {
+          "title": "Oklahoma: official constitutional text or legislative explanation (Article VI, §11)",
+          "url": "https://oklegal.onenet.net/okcon/VI-11.html",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "OR",
+      "name": "Oregon",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article V, §15b(2)",
+      "rule_text": "2/3 of members present in each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "present_members",
+      "senate_members": 30,
+      "house_members": 60,
+      "senate_threshold": 20,
+      "house_threshold": 40,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": true,
+      "notes": "Counts apply to a fully occupied legislature and ordinary bills; specialized bill categories and procedural rules are outside this calculation.",
+      "rule_sources": [
+        {
+          "title": "Oregon: official constitutional text or legislative explanation (Article V, §15b(2))",
+          "url": "https://www.oregonlegislature.gov/bills_laws/ors/orcons.html",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "PA",
+      "name": "Pennsylvania",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article IV, §15",
+      "rule_text": "2/3 of members elected to each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "elected_members",
+      "senate_members": 50,
+      "house_members": 203,
+      "senate_threshold": 34,
+      "house_threshold": 136,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": false,
+      "notes": "Counts apply to a fully occupied legislature and ordinary bills; specialized bill categories and procedural rules are outside this calculation.",
+      "rule_sources": [
+        {
+          "title": "Pennsylvania: official constitutional text or legislative explanation (Article IV, §15)",
+          "url": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/00/00.htm",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "RI",
+      "name": "Rhode Island",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article IX, §14",
+      "rule_text": "3/5 of members present and voting in each chamber must vote to override.",
+      "numerator": 3,
+      "denominator": 5,
+      "comparison": "at_least",
+      "basis": "present_and_voting",
+      "senate_members": 38,
+      "house_members": 75,
+      "senate_threshold": 23,
+      "house_threshold": 45,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": true,
+      "notes": "Counts apply to a fully occupied legislature and ordinary bills; specialized bill categories and procedural rules are outside this calculation.",
+      "rule_sources": [
+        {
+          "title": "Rhode Island: official constitutional text or legislative explanation (Article IX, §14)",
+          "url": "https://rilegislature.gov/riconstitution/Constitution/ConstFull.aspx",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "SC",
+      "name": "South Carolina",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article IV, §21; Board of Trustees v. State, Opinion 27035 (2011)",
+      "rule_text": "Two-thirds of members present and voting in each chamber must approve, with at least two-thirds of a quorum voting yes.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "present_and_voting_with_quorum_floor",
+      "senate_members": 46,
+      "house_members": 124,
+      "senate_threshold": 31,
+      "house_threshold": 83,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": true,
+      "notes": "Two-thirds present and voting is subject to a floor of two-thirds of a quorum. The Supreme Court rejected 33-10 House and 1-0 Senate overrides in Board of Trustees v. State (2011). With full membership, minimum quorum is 24 Senate/63 House, so the yes-vote floor is 16/42; full-attendance thresholds remain 31/83.",
+      "rule_sources": [
+        {
+          "title": "South Carolina: official constitutional text or legislative explanation (Article IV, §21; Board of Trustees v. State, Opinion 27035 (2011))",
+          "url": "https://www.sccourts.org/media/opinions/HTMLFiles/SC/27035.htm",
+          "retrieved": "2026-11-27"
+        },
+        {
+          "title": "South Carolina: supplementary official explanation (Article IV, §21; Board of Trustees v. State, Opinion 27035 (2011))",
+          "url": "https://www.scstatehouse.gov/CommitteeInfo/AdHocRulesReviewCommittee/Final%20Letter%20and%20House%20Rules%20Recommendations.pdf",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      },
+      "minimum_yes_votes": {
+        "senate": 16,
+        "house": 42,
+        "basis": "two-thirds of minimum quorum, assuming full membership"
+      }
+    },
+    {
+      "state": "SD",
+      "name": "South Dakota",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article IV, §4",
+      "rule_text": "2/3 of the membership of each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "total_membership",
+      "senate_members": 35,
+      "house_members": 70,
+      "senate_threshold": 24,
+      "house_threshold": 47,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": false,
+      "notes": "Counts apply to a fully occupied legislature and ordinary bills; specialized bill categories and procedural rules are outside this calculation.",
+      "rule_sources": [
+        {
+          "title": "South Dakota: official constitutional text or legislative explanation (Article IV, §4)",
+          "url": "https://sdlegislature.gov/api/Statutes/0N-4.html?all=true",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "TN",
+      "name": "Tennessee",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article III, §18",
+      "rule_text": "More than one-half of the full membership to which each chamber is entitled must vote to override.",
+      "numerator": 1,
+      "denominator": 2,
+      "comparison": "strictly_greater_than",
+      "basis": "entitled_membership",
+      "senate_members": 33,
+      "house_members": 99,
+      "senate_threshold": 17,
+      "house_threshold": 50,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "floor(membership/2)+1",
+      "attendance_sensitive": false,
+      "notes": "Strict majority, not exactly one-half. Official guidance uses the membership each body is constitutionally entitled to.",
+      "rule_sources": [
+        {
+          "title": "Tennessee: official constitutional text or legislative explanation (Article III, §18)",
+          "url": "https://wapp.capitol.tn.gov/apps/Information/About/BillToLaw",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "TX",
+      "name": "Texas",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article IV, §14; Senate Rule 6.20",
+      "rule_text": "Two-thirds of members present in the originating chamber and two-thirds of the membership in the second chamber; see Senate Rule 6.20.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "origin_present_second_elected",
+      "senate_members": 31,
+      "house_members": 150,
+      "senate_threshold": 21,
+      "house_threshold": 100,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": true,
+      "notes": "Article IV §14 distinguishes two-thirds present in the chamber of origin from two-thirds of the members of the second chamber. Senate Rule 6.20 explicitly requires two-thirds elected for House-originated bills and two-thirds present for Senate-originated bills. Full-attendance counts are 21 Senate and 100 House in either order.",
+      "rule_sources": [
+        {
+          "title": "Texas: official constitutional text or legislative explanation (Article IV, §14; Senate Rule 6.20)",
+          "url": "https://statutes.capitol.texas.gov/Docs/CN/pdf/CN.4/CN.4.14.pdf",
+          "retrieved": "2026-11-27"
+        },
+        {
+          "title": "Texas: supplementary official explanation (Article IV, §14; Senate Rule 6.20)",
+          "url": "https://tlc.texas.gov/docs/legref/TXLegeManual2023.pdf",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "UT",
+      "name": "Utah",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article VII, §8(1)",
+      "rule_text": "2/3 of members elected to each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "elected_members",
+      "senate_members": 29,
+      "house_members": 75,
+      "senate_threshold": 20,
+      "house_threshold": 50,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": false,
+      "notes": "Counts apply to a fully occupied legislature and ordinary bills; specialized bill categories and procedural rules are outside this calculation.",
+      "rule_sources": [
+        {
+          "title": "Utah: official constitutional text or legislative explanation (Article VII, §8(1))",
+          "url": "https://le.utah.gov/xcode/Articlevii/Article_VII%2C_Section_8.html",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "VT",
+      "name": "Vermont",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Chapter II, §11",
+      "rule_text": "2/3 of members present in each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "present_members",
+      "senate_members": 30,
+      "house_members": 150,
+      "senate_threshold": 20,
+      "house_threshold": 100,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": true,
+      "notes": "Two-thirds of members present in each house. Party labels, Progressive members, and coalitions do not change this legal vote requirement.",
+      "rule_sources": [
+        {
+          "title": "Vermont: official constitutional text or legislative explanation (Chapter II, §11)",
+          "url": "https://legislature.vermont.gov/statutes/constitution-of-the-state-of-vermont",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "VA",
+      "name": "Virginia",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article V, §6(b)(ii)",
+      "rule_text": "Two-thirds of members present in each chamber must approve, including at least a majority of all members elected to that chamber.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "present_members_with_elected_majority_floor",
+      "senate_members": 40,
+      "house_members": 100,
+      "senate_threshold": 27,
+      "house_threshold": 67,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": true,
+      "notes": "Two-thirds present must also include a strict majority of all elected members: at full membership the absolute floor is 21 Senate/51 House, while full-attendance thresholds are 27/67.",
+      "rule_sources": [
+        {
+          "title": "Virginia: official constitutional text or legislative explanation (Article V, §6(b)(ii))",
+          "url": "https://law.lis.virginia.gov/constitution/article5/section6/",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      },
+      "minimum_yes_votes": {
+        "senate": 21,
+        "house": 51,
+        "basis": "majority of elected members, assuming no vacancies"
+      }
+    },
+    {
+      "state": "WA",
+      "name": "Washington",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article III, §12",
+      "rule_text": "2/3 of members present in each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "present_members",
+      "senate_members": 49,
+      "house_members": 98,
+      "senate_threshold": 33,
+      "house_threshold": 66,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": true,
+      "notes": "Counts apply to a fully occupied legislature and ordinary bills; specialized bill categories and procedural rules are outside this calculation.",
+      "rule_sources": [
+        {
+          "title": "Washington: official constitutional text or legislative explanation (Article III, §12)",
+          "url": "https://lawfilesext.leg.wa.gov/Law/Constitution/State%20Constitution%20Articles%20and%20Amendments%20Combined/WA%20CONSTITUTION.htm",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "WV",
+      "name": "West Virginia",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article VII, §14",
+      "rule_text": "More than one-half of members elected to each chamber must vote to override.",
+      "numerator": 1,
+      "denominator": 2,
+      "comparison": "strictly_greater_than",
+      "basis": "elected_members",
+      "senate_members": 34,
+      "house_members": 100,
+      "senate_threshold": 18,
+      "house_threshold": 51,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "floor(membership/2)+1",
+      "attendance_sensitive": false,
+      "notes": "Strict majority for ordinary bills under Article VII §14. Appropriation-bill/item vetoes under §15 have separate rules and are excluded.",
+      "rule_sources": [
+        {
+          "title": "West Virginia: official constitutional text or legislative explanation (Article VII, §14)",
+          "url": "https://code.wvlegislature.gov/west-virginia-constitution",
+          "retrieved": "2026-11-27"
+        },
+        {
+          "title": "West Virginia: supplementary official explanation (Article VII, §14)",
+          "url": "https://www.courtswv.gov/sites/default/pubfilesmnt/2025-05/WVPocketConstitution.pdf",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "WI",
+      "name": "Wisconsin",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article V, §10(2)(a)",
+      "rule_text": "2/3 of members present in each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "present_members",
+      "senate_members": 33,
+      "house_members": 99,
+      "senate_threshold": 22,
+      "house_threshold": 66,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": true,
+      "notes": "Two-thirds present in each house; the Legislative Reference Bureau explains this as the override process for a full bill.",
+      "rule_sources": [
+        {
+          "title": "Wisconsin: official constitutional text or legislative explanation (Article V, §10(2)(a))",
+          "url": "https://cdm16831.contentdm.oclc.org/digital/api/collection/p16831coll2/id/2027/download",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    },
+    {
+      "state": "WY",
+      "name": "Wyoming",
+      "as_of": "2026-11-27",
+      "scope": "ordinary full-bill gubernatorial veto",
+      "constitutional_provision": "Article IV, §8",
+      "rule_text": "2/3 of members elected to each chamber must vote to override.",
+      "numerator": 2,
+      "denominator": 3,
+      "comparison": "at_least",
+      "basis": "elected_members",
+      "senate_members": 31,
+      "house_members": 62,
+      "senate_threshold": 21,
+      "house_threshold": 42,
+      "joint_members": null,
+      "joint_threshold": null,
+      "full_attendance_assumption": "All authorized seats filled; every member present and casting a yes-or-no vote; ordinary bill; required quorum satisfied.",
+      "threshold_method": "ceil(membership*numerator/denominator)",
+      "attendance_sensitive": false,
+      "notes": "Counts apply to a fully occupied legislature and ordinary bills; specialized bill categories and procedural rules are outside this calculation.",
+      "rule_sources": [
+        {
+          "title": "Wyoming: official constitutional text or legislative explanation (Article IV, §8)",
+          "url": "https://sos.wyo.gov/Forms/Publications/WYConstitution.pdf",
+          "retrieved": "2026-11-27"
+        }
+      ],
+      "cross_check_source": {
+        "title": "NCSL: Veto Overrides and Supermajorities",
+        "url": "https://www.ncsl.org/center-for-legislative-strengthening/veto-overrides-and-supermajorities",
+        "updated": "2025-01-07",
+        "retrieved": "2026-11-27"
+      },
+      "total_membership_source": {
+        "title": "NCSL: 2026 Legislative Races by State and Chamber",
+        "url": "https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber",
+        "updated": "2026-06-25",
+        "retrieved": "2026-11-27"
+      }
+    }
+  ],
+  "validation": {
+    "state_count": 50,
+    "chamber_count": 99,
+    "total_authorized_seats": 7386,
+    "simple_majority_states": [
+      "AL",
+      "AR",
+      "IN",
+      "KY",
+      "TN",
+      "WV"
+    ],
+    "separate_three_fifths_states": [
+      "DE",
+      "IL",
+      "MD",
+      "NE",
+      "NC",
+      "OH",
+      "RI"
+    ],
+    "joint_override_states": [
+      "AK"
+    ],
+    "unicameral_states": [
+      "NE"
+    ]
+  }
+}

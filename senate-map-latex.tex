@@ -1,0 +1,33 @@
+\documentclass[12pt]{article}
+\usepackage[paperwidth=16in,paperheight=11in,margin=0pt]{geometry}
+\usepackage{graphicx,xcolor,eso-pic,lmodern}
+\usepackage[colorlinks=true,urlcolor=ink,linkcolor=muted,pdfborder={0 0 0}]{hyperref}
+\input{pdf-native-controls.tex}
+\input{pdf-state-navigation.tex}
+\ifdefined\XeTeXversion\special{pdf:minorversion 7}\else\ifdefined\pdfminorversion\pdfminorversion=7\fi\fi
+\definecolor{ink}{HTML}{20394B}
+\definecolor{muted}{HTML}{5A6F7D}
+\definecolor{rulegray}{HTML}{D5DFE5}
+\hypersetup{pdftitle={Election atlas: five interactive views},
+pdfsubject={One-page election atlas with Government, Governor, State Senate, State House, and U.S. Senate tabs},
+pdfpagemode=UseNone,pdfpagelayout=SinglePage}
+\pagestyle{empty}
+\setlength{\unitlength}{1bp}
+\begin{document}
+\AddToShipoutPictureFG*{\AtPageLowerLeft{%
+\setlength{\unitlength}{1bp}%
+\begin{picture}(0,0)
+  \put(48,754){\color{muted}\sffamily\fontsize{10}{12}\selectfont ELECTION ATLAS\quad /\quad INTERACTIVE FIGURE}
+  \put(48,715){\color{ink}\fontsize{32}{36}\selectfont 2026 elections and 2027 government}
+  \put(48,689){\color{muted}\fontsize{14}{18}\selectfont Explore state control, governors, legislatures, and U.S. Senate results.}
+  \put(48,675){\color{rulegray}\rule{1056bp}{0.6bp}}
+  \put(48,96){\input{government-interactive.tex}}
+  \put(48,70){\color{rulegray}\rule{1056bp}{0.6bp}}
+  \put(48,53){\color{muted}\fontsize{9}{11}\selectfont Sources: state election authorities, MultiState, Ballotpedia, and state constitutions. Snapshot checked November 27, 2026.}
+  \put(48,38){\color{muted}\fontsize{9}{11}\selectfont State control: projected 2027 membership. Ordinary in-session overrides assume full seats, attendance, voting, and bloc unity. Source details in each card.}
+  \put(1096,22){\color{muted}\fontsize{10}{12}\selectfont 1}
+  \put(0,0){\FinishFields}
+\end{picture}%
+}}
+\null
+\end{document}

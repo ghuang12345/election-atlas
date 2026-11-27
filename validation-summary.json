@@ -1,0 +1,24 @@
+{
+  "as_of": "2026-11-27",
+  "pdf_sha256": "d8ed179c7ea1263ee5042a8f48955074830cce8037410f637d70759046e8d165",
+  "source_zip_sha256": "fb2d42e9267dad548e369c9c6240ba9b4ce668254420e17ab8eca19876268241",
+  "pages": 1,
+  "views": [
+    "Government",
+    "Governor",
+    "State Senate",
+    "State House",
+    "U.S. Senate"
+  ],
+  "states": 50,
+  "state_view_combinations": 250,
+  "ordered_tab_transitions": 25,
+  "northeast_callouts": 8,
+  "fields": 511,
+  "widget_annotations": 9640,
+  "checks_passed": 240928,
+  "native_event_sequences": 599,
+  "embedded_artwork_pages_verified": 255,
+  "interaction_engine": "PDFium",
+  "result": "passed"
+}

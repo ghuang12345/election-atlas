@@ -1,0 +1,48 @@
+% Additive helpers for pdf-native-controls.tex. Works with pdfLaTeX and XeLaTeX.
+% A group is ONE terminal pushbutton field containing unnamed widget Kids.
+% /Hide targets the terminal field name and therefore changes all its widgets.
+% Do not substitute a nonterminal parent with named child fields: PDFium's
+% field-name lookup would only select the first matching terminal descendant.
+\newcommand\PDFRef[1]{\csname PDFRef#1\endcsname}
+\newcommand\PDFReserveObject[1]{%
+  \ifdefined\XeTeXversion
+    \expandafter\xdef\csname PDFRef#1\endcsname{@#1}%
+  \else
+    \pdfobj reserveobjnum
+    \expandafter\xdef\csname PDFNumber#1\endcsname{\the\pdflastobj}%
+    \expandafter\xdef\csname PDFRef#1\endcsname{\the\pdflastobj\space 0 R}%
+  \fi
+}
+\newcommand\PDFWriteObject[2]{%
+  \ifdefined\XeTeXversion
+    \special{pdf:obj @#1 << #2 >>}%
+  \else
+    \immediate\pdfobj useobjnum\csname PDFNumber#1\endcsname{<< #2 >>}%
+  \fi
+}
+% Shared indirect actions: every hotspot for a state/view references one action.
+\newcommand\PDFAction[2]{\PDFReserveObject{#1}\PDFWriteObject{#1}{#2}}
+\newcommand\PDFBeginControlGroup[1]{%
+  \PDFReserveObject{#1}%
+  \expandafter\gdef\csname PDFKids#1\endcsname{}%
+  \xdef\PDFFields{\PDFFields\space\PDFRef{#1}}%
+}
+% Optional border, then parent field, widget object ID, width, height, dictionary.
+% Each child has its own /A, while field flags and name belong to its parent.
+\newcommand\PDFGroupWidget[6][1000]{%
+  \ifdefined\XeTeXversion
+    \special{pdf:ann @#3 width #4bp height #5bp depth 0bp <<
+      /Type /Annot /Subtype /Widget /Parent \PDFRef{#2}
+      /NM (#3) /Border [0 0 #1] /BS << /W #1 /S /S >> #6 >>}%
+    \expandafter\xdef\csname PDFKids#2\endcsname{\csname PDFKids#2\endcsname\space @#3}%
+  \else
+    \pdfannot width #4bp height #5bp depth 0bp {
+      /Subtype /Widget /Parent \PDFRef{#2}
+      /NM (#3) /Border [0 0 #1] /BS << /W #1 /S /S >> #6 }%
+    \expandafter\xdef\csname PDFKids#2\endcsname{\csname PDFKids#2\endcsname\space \the\pdflastannot\space 0 R}%
+  \fi
+}
+\newcommand\PDFFinishControlGroup[1]{%
+  \PDFWriteObject{#1}{/FT /Btn /Ff 65536 /T (#1)
+    /Kids [\csname PDFKids#1\endcsname]}%
+}
